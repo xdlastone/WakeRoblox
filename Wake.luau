@@ -1,5 +1,5 @@
 -- Конфигурация
-local discordInvite = "https://t.me/wake_roblox" -- замени на свою ссылку
+local discordInvite = "https://t.me/wake_roblox"
 
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
@@ -348,4 +348,5 @@ UIS.InputBegan:Connect(function(input, gameProcessed)
 		end
 	end
 end)
+
 
